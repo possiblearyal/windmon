@@ -17,7 +17,7 @@ export default function TypeChartTable() {
 
   return (
     <div className="overflow-auto h-[99vh] flex flex-row items-center justify-center">
-      <table className="border-collapse">
+      <table className="border-collapse border border-border w-full h-full">
         <thead>
           <tr className="bg-black text-white">
             <th className="sticky left-0 z-10 p-2 text-sm font-semibold">
@@ -26,8 +26,8 @@ export default function TypeChartTable() {
             {types.map((defenseType) => (
               <th
                 key={defenseType}
-                className="px-3 py-1 text-xs font-semibold"
-                style={{ backgroundColor: typeChart[defenseType].color }}
+                className="px-3 py-1 text-xs font-semibold border border-border"
+                style={{ backgroundColor: `#${typeChart[defenseType].color}` }}
               >
                 {defenseType.toUpperCase()}
               </th>
@@ -39,8 +39,8 @@ export default function TypeChartTable() {
           {types.map((attackType) => (
             <tr key={attackType}>
               <th
-                className="sticky left-0 bg-white text-black text-xs font-semibold"
-                style={{ color: typeChart[attackType].color }}
+                className="sticky left-0 bg-white text-black border border-border text-xs font-semibold"
+                style={{ color: `#${typeChart[attackType].color}` }}
               >
                 {attackType.toUpperCase()}
               </th>
@@ -50,7 +50,7 @@ export default function TypeChartTable() {
                 return (
                   <td
                     key={`${attackType}-${defenseType}`}
-                    className={`text-center text-xs font-bold w-6 h-6 ${effectiveness.cls}`}
+                    className={`text-center border border-border text-xs font-bold w-6 h-6 ${effectiveness.cls}`}
                   >
                     {effectiveness.label}
                   </td>

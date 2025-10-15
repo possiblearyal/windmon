@@ -28,7 +28,7 @@ export const typeChart: Types = {
     immunities: [],
   },
   electric: {
-    color: "ffff00",
+    color: "cccc00",
     weaknesses: ["ground"],
     resistances: ["electric", "flying", "steel"],
     immunities: [],
@@ -81,13 +81,13 @@ export const typeChart: Types = {
     immunities: ["poison"],
   },
   ground: {
-    color: "ffff00",
+    color: "bb9933",
     weaknesses: ["water", "grass", "ice"],
     resistances: ["poison", "rock"],
     immunities: ["electric"],
   },
   rock: {
-    color: "ee3333",
+    color: "ee6633",
     weaknesses: ["water", "grass", "fighting", "steel"],
     resistances: ["normal", "fire", "poison", "flying"],
     immunities: [],
