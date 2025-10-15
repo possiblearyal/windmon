@@ -2,29 +2,21 @@ import { Types } from "@/types/windmon";
 
 export const typeChart: Types = {
   water: {
-    color: "0000ff",
+    color: "0000aa",
     weaknesses: ["electric", "grass"],
-    resistances: [
-      "fire",
-      "water",
-      "ice",
-      "steel",
-      "fighting",
-      "rock",
-      "ground",
-    ],
+    resistances: ["fire", "water", "steel", "ground", "rock"],
     immunities: [],
   },
   fire: {
     color: "ff0000",
-    weaknesses: ["water", "ground", "rock"],
+    weaknesses: ["water", "aqua", "ground", "rock"],
     resistances: ["fire", "grass", "ice", "bug", "steel", "fairy"],
     immunities: [],
   },
   grass: {
     color: "00ff00",
     weaknesses: ["fire", "ice", "poison", "flying", "bug"],
-    resistances: ["water", "electric", "grass", "ground"],
+    resistances: ["water", "aqua", "electric", "grass", "ground"],
     immunities: [],
   },
   electric: {
@@ -53,7 +45,7 @@ export const typeChart: Types = {
   },
   ice: {
     color: "00ffff",
-    weaknesses: ["fighting", "water", "rock", "fire", "steel"],
+    weaknesses: ["fighting", "aqua", "rock", "fire", "steel"],
     resistances: ["ice"],
     immunities: [],
   },
@@ -65,7 +57,7 @@ export const typeChart: Types = {
   },
   steel: {
     color: "999999",
-    weaknesses: ["fighting", "ground", "fire", "water", "sound"],
+    weaknesses: ["fighting", "ground", "fire", "aqua", "sound"],
     resistances: [
       "normal",
       "grass",
@@ -100,14 +92,14 @@ export const typeChart: Types = {
   },
   psychic: {
     color: "ff00ff",
-    weaknesses: ["bug", "dark"],
+    weaknesses: ["bug", "dark", "water"],
     resistances: ["fighting", "psychic"],
     immunities: [],
   },
   dragon: {
     color: "0011ff",
-    weaknesses: ["ice", "dragon", "fairy"],
-    resistances: ["ghost", "dark", "electric", "grass"],
+    weaknesses: ["ice", "dragon", "fairy", "aqua"],
+    resistances: ["ghost", "water", "fire", "electric", "grass"],
     immunities: [],
   },
   ghost: {
@@ -122,15 +114,29 @@ export const typeChart: Types = {
     resistances: ["ghost", "dark"],
     immunities: ["psychic"],
   },
+  aqua: {
+    color: "0000ff",
+    weaknesses: ["grass"],
+    resistances: [
+      "fire",
+      "ice",
+      "steel",
+      "fighting",
+      "ground",
+      "psychic",
+      "poison",
+    ],
+    immunities: ["fairy", "sound"],
+  },
   fairy: {
     color: "ff0088",
-    weaknesses: ["poison", "steel", "bug", "water", "sound"],
+    weaknesses: ["poison", "steel", "bug", "aqua", "sound"],
     resistances: ["dark", "fighting"],
     immunities: ["dragon", "ghost"],
   },
   sound: {
     color: "55ff88",
-    weaknesses: ["water", "ice", "normal"],
+    weaknesses: ["aqua", "ice", "normal"],
     resistances: ["steel", "electric", "fairy"],
     immunities: [],
   },
