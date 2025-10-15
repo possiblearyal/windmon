@@ -1,10 +1,18 @@
 import { Types } from "@/types/windmon";
 
-const types: Types = {
+export const types: Types = {
   water: {
     color: "0000ff",
     weaknesses: ["electric", "grass"],
-    resistances: ["fire", "water", "ice", "steel", "fighting", "rock", "ground"],
+    resistances: [
+      "fire",
+      "water",
+      "ice",
+      "steel",
+      "fighting",
+      "rock",
+      "ground",
+    ],
     immunities: [],
   },
   fire: {
@@ -41,44 +49,89 @@ const types: Types = {
     color: "33eeee",
     weaknesses: ["electric", "rock", "ice"],
     resistances: ["fighting", "bug", "grass"],
-    immunities: ["ground"]
+    immunities: ["ground"],
   },
   ice: {
     color: "00ffff",
     weaknesses: ["fighting", "water", "rock", "fire", "steel"],
     resistances: ["ice"],
-    immunities: []
+    immunities: [],
   },
   poison: {
     color: "ff00ff",
     weaknesses: ["ground", "bug", "psychic"],
     resistances: ["fighting", "poison", "grass"],
-    immunities: []
+    immunities: [],
   },
   steel: {
     color: "999999",
     weaknesses: ["fighting", "ground", "fire", "water"],
-    resistances: ["normal", "grass", "ice", "flying", "psychic", "bug", "rock", "dragon", "steel", "fairy"],
-    immunities: ["poison"]
+    resistances: [
+      "normal",
+      "grass",
+      "ice",
+      "flying",
+      "psychic",
+      "bug",
+      "rock",
+      "dragon",
+      "steel",
+      "fairy",
+    ],
+    immunities: ["poison"],
   },
   ground: {
     color: "ffff00",
     weaknesses: ["water", "grass", "ice"],
     resistances: ["poison", "rock"],
-    immunities: ["electric"]
-  }, 
+    immunities: ["electric"],
+  },
   rock: {
     color: "ee3333",
     weaknesses: ["water", "grass", "fighting", "steel"],
     resistances: ["normal", "fire", "poison", "flying"],
-    immunities: []
+    immunities: [],
   },
   bug: {
     color: "22dd22",
     weaknesses: ["fire", "flying", "rock"],
     resistances: ["fighting", "grass", "ground", "fairy"],
-    immunities: []
+    immunities: [],
   },
-  
-
+  psychic: {
+    color: "ff00ff",
+    weaknesses: ["bug", "dark"],
+    resistances: ["fighting", "psychic"],
+    immunities: [],
+  },
+  dragon: {
+    color: "0011ff",
+    weaknesses: ["ice", "dragon", "fairy"],
+    resistances: ["ghost", "dark", "electric", "grass"],
+    immunities: [],
+  },
+  ghost: {
+    color: "111111",
+    weaknesses: ["fairy", "dark", "ghost"],
+    resistances: [],
+    immunities: ["normal", "fighting"],
+  },
+  dark: {
+    color: "222222",
+    weaknesses: ["fighting", "bug"],
+    resistances: ["ghost", "dark"],
+    immunities: ["psychic"],
+  },
+  fairy: {
+    color: "ff0088",
+    weaknesses: ["poison", "steel", "bug", "water"],
+    resistances: ["dark", "fighting"],
+    immunities: ["dragon", "ghost"],
+  },
+  sound: {
+    color: "55ff88",
+    weaknesses: ["water", "ice", "normal"],
+    resistances: ["steel", "electric", "fairy"],
+    immunities: [],
+  },
 };
