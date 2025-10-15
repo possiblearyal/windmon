@@ -33,8 +33,8 @@ const types: Types = {
   },
   fighting: {
     color: "aa6666",
-    weaknesses: ["flying", "psychic"],
-    resistances: ["rock", "bug"],
+    weaknesses: ["flying", "psychic", "fairy"],
+    resistances: ["rock", "bug", "dark"],
     immunities: [],
   },
   flying: {
@@ -45,9 +45,40 @@ const types: Types = {
   },
   ice: {
     color: "00ffff",
-    weaknesses: ["fighting", "water", "rock", "fire"],
+    weaknesses: ["fighting", "water", "rock", "fire", "steel"],
     resistances: ["ice"],
     immunities: []
   },
+  poison: {
+    color: "ff00ff",
+    weaknesses: ["ground", "bug", "psychic"],
+    resistances: ["fighting", "poison", "grass"],
+    immunities: []
+  },
+  steel: {
+    color: "999999",
+    weaknesses: ["fighting", "ground", "fire", "water"],
+    resistances: ["normal", "grass", "ice", "flying", "psychic", "bug", "rock", "dragon", "steel", "fairy"],
+    immunities: ["poison"]
+  },
+  ground: {
+    color: "ffff00",
+    weaknesses: ["water", "grass", "ice"],
+    resistances: ["poison", "rock"],
+    immunities: ["electric"]
+  }, 
+  rock: {
+    color: "ee3333",
+    weaknesses: ["water", "grass", "fighting", "steel"],
+    resistances: ["normal", "fire", "poison", "flying"],
+    immunities: []
+  },
+  bug: {
+    color: "22dd22",
+    weaknesses: ["fire", "flying", "rock"],
+    resistances: ["fighting", "grass", "ground", "fairy"],
+    immunities: []
+  },
   
+
 };
