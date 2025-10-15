@@ -8,9 +8,11 @@ export interface Windmon {
   specialDefense: number;
   speed: number;
   evolution?: string;
+  mega?: string;
   abilities: string[];
   description: string;
   sprite: string;
+  moves: string[];
 }
 
 export interface Types {
