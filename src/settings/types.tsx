@@ -37,7 +37,7 @@ export const typeChart: Types = {
     color: "aaaaaa",
     weaknesses: ["fighting"],
     resistances: [],
-    immunities: ["ghost"],
+    immunities: ["ghost", "sound"],
   },
   fighting: {
     color: "aa6666",
@@ -65,7 +65,7 @@ export const typeChart: Types = {
   },
   steel: {
     color: "999999",
-    weaknesses: ["fighting", "ground", "fire", "water"],
+    weaknesses: ["fighting", "ground", "fire", "water", "sound"],
     resistances: [
       "normal",
       "grass",
@@ -82,7 +82,7 @@ export const typeChart: Types = {
   },
   ground: {
     color: "bb9933",
-    weaknesses: ["water", "grass", "ice"],
+    weaknesses: ["water", "grass", "ice", "sound"],
     resistances: ["poison", "rock"],
     immunities: ["electric"],
   },
@@ -114,7 +114,7 @@ export const typeChart: Types = {
     color: "111111",
     weaknesses: ["fairy", "dark", "ghost"],
     resistances: [],
-    immunities: ["normal", "fighting"],
+    immunities: ["normal", "fighting", "sound"],
   },
   dark: {
     color: "222222",
@@ -124,7 +124,7 @@ export const typeChart: Types = {
   },
   fairy: {
     color: "ff0088",
-    weaknesses: ["poison", "steel", "bug", "water"],
+    weaknesses: ["poison", "steel", "bug", "water", "sound"],
     resistances: ["dark", "fighting"],
     immunities: ["dragon", "ghost"],
   },
