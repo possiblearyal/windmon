@@ -20,5 +20,5 @@ export interface Types {
     resistances: string[];
     immunities: string[];
     specialInteractions?: string[];
-  }
+  };
 }

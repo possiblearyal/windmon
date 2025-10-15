@@ -1,6 +1,6 @@
 import { Types } from "@/types/windmon";
 
-export const types: Types = {
+export const typeChart: Types = {
   water: {
     color: "0000ff",
     weaknesses: ["electric", "grass"],
