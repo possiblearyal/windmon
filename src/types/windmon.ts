@@ -1,4 +1,5 @@
 export interface Windmon {
+  winddexNumber: number;
   name: string;
   type: string[];
   hp: number;
@@ -9,10 +10,10 @@ export interface Windmon {
   speed: number;
   evolution?: string;
   mega?: string;
-  abilities: string[];
-  description: string;
+  abilities?: string[];
+  description?: string;
   sprite: string;
-  moves: string[];
+  moves?: string[];
 }
 
 export interface Types {
