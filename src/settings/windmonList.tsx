@@ -128,7 +128,7 @@ export const windmon: Windmon[] = [
     moves: [],
   },
   {
-    winddexNumber: -6,
+    winddexNumber: -6.1,
     name: "mega-charizard-y",
     type: ["fire", "flying"],
     hp: 1,
@@ -520,7 +520,7 @@ export const windmon: Windmon[] = [
     moves: [],
   },
   {
-    winddexNumber: -26,
+    winddexNumber: -26.1,
     name: "mega-raichu-y",
     type: ["electric"],
     hp: 1,
@@ -2561,7 +2561,7 @@ export const windmon: Windmon[] = [
     moves: [],
   },
   {
-    winddexNumber: -150,
+    winddexNumber: -150.1,
     name: "mega-mewtwo-y",
     type: ["psychic"],
     hp: 1,
