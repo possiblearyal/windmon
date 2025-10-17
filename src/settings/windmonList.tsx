@@ -14,7 +14,11 @@ export const windmon: Windmon[] = [
     evolution: "ivysaur",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -30,7 +34,11 @@ export const windmon: Windmon[] = [
     evolution: "venusaur",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -46,7 +54,11 @@ export const windmon: Windmon[] = [
     mega: "mega-venusaur",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -61,7 +73,11 @@ export const windmon: Windmon[] = [
     speed: 80,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -77,7 +93,11 @@ export const windmon: Windmon[] = [
     evolution: "charmeleon",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -93,7 +113,11 @@ export const windmon: Windmon[] = [
     evolution: "charizard",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -109,7 +133,11 @@ export const windmon: Windmon[] = [
     mega: ["mega-charizard-x", "mega-charizard-y"],
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -124,7 +152,11 @@ export const windmon: Windmon[] = [
     speed: 100,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -139,7 +171,11 @@ export const windmon: Windmon[] = [
     speed: 100,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -155,7 +191,11 @@ export const windmon: Windmon[] = [
     evolution: "wartortle",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -171,7 +211,11 @@ export const windmon: Windmon[] = [
     evolution: "blastoise",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -187,7 +231,11 @@ export const windmon: Windmon[] = [
     mega: "mega-blastoise",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -202,7 +250,11 @@ export const windmon: Windmon[] = [
     speed: 92,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -218,7 +270,11 @@ export const windmon: Windmon[] = [
     evolution: "metapod",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -234,7 +290,11 @@ export const windmon: Windmon[] = [
     evolution: "butterfree",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -249,7 +309,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -265,7 +329,11 @@ export const windmon: Windmon[] = [
     evolution: "kakuna",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -281,7 +349,11 @@ export const windmon: Windmon[] = [
     evolution: "beedrill",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -297,7 +369,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-beedrill",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -313,7 +389,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-beedrill",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -329,7 +409,11 @@ export const windmon: Windmon[] = [
     evolution: "pidgeotto",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -345,7 +429,11 @@ export const windmon: Windmon[] = [
     evolution: "pidgeot",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -361,7 +449,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-pidgeot",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -376,7 +468,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -392,7 +488,11 @@ export const windmon: Windmon[] = [
     evolution: "raticate",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -407,7 +507,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -423,7 +527,11 @@ export const windmon: Windmon[] = [
     evolution: "fearow",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -438,7 +546,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -454,7 +566,11 @@ export const windmon: Windmon[] = [
     evolution: "arbok",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -469,7 +585,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -485,7 +605,11 @@ export const windmon: Windmon[] = [
     evolution: "raichu",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -501,7 +625,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: ["mega-raichu-x", "mega-raichu-y"],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -516,7 +644,11 @@ export const windmon: Windmon[] = [
     speed: 130,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -531,7 +663,11 @@ export const windmon: Windmon[] = [
     speed: 130,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -547,7 +683,11 @@ export const windmon: Windmon[] = [
     evolution: "sandslash",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -562,12 +702,16 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
     winddexNumber: 29,
-    name: "nidoran-♀️",
+    name: "nidoran-♀",
     type: ["poison"],
     hp: 1,
     attack: 1,
@@ -578,7 +722,11 @@ export const windmon: Windmon[] = [
     evolution: "nidorina",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -594,7 +742,11 @@ export const windmon: Windmon[] = [
     evolution: "nidoqueen",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -609,12 +761,16 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
     winddexNumber: 32,
-    name: "nidoran-♂️",
+    name: "nidoran-♂",
     type: ["poison"],
     hp: 1,
     attack: 1,
@@ -625,7 +781,11 @@ export const windmon: Windmon[] = [
     evolution: "nidorino",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -641,7 +801,11 @@ export const windmon: Windmon[] = [
     evolution: "nidoking",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -656,7 +820,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -672,7 +840,11 @@ export const windmon: Windmon[] = [
     evolution: "clefable",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -688,7 +860,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-clefable",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -703,7 +879,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -719,7 +899,11 @@ export const windmon: Windmon[] = [
     evolution: "ninetales",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -734,7 +918,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -750,7 +938,11 @@ export const windmon: Windmon[] = [
     evolution: "wigglytuff",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -765,7 +957,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -781,7 +977,11 @@ export const windmon: Windmon[] = [
     evolution: "golbat",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -796,7 +996,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -812,7 +1016,11 @@ export const windmon: Windmon[] = [
     evolution: "gloom",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -828,7 +1036,11 @@ export const windmon: Windmon[] = [
     evolution: "vileplume",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -843,7 +1055,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -859,7 +1075,11 @@ export const windmon: Windmon[] = [
     evolution: "parasect",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -874,7 +1094,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -890,7 +1114,11 @@ export const windmon: Windmon[] = [
     evolution: "venomoth",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -905,7 +1133,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -921,7 +1153,11 @@ export const windmon: Windmon[] = [
     evolution: "dugtrio",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -936,7 +1172,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -952,7 +1192,11 @@ export const windmon: Windmon[] = [
     evolution: "persian",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -967,7 +1211,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -983,7 +1231,11 @@ export const windmon: Windmon[] = [
     evolution: "golduck",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -998,7 +1250,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1014,7 +1270,11 @@ export const windmon: Windmon[] = [
     evolution: "primeape",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1029,7 +1289,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1045,7 +1309,11 @@ export const windmon: Windmon[] = [
     evolution: "arcanine",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1060,7 +1328,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1076,7 +1348,11 @@ export const windmon: Windmon[] = [
     evolution: "poliwhirl",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1092,7 +1368,11 @@ export const windmon: Windmon[] = [
     evolution: "poliwrath",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1107,7 +1387,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1123,7 +1407,11 @@ export const windmon: Windmon[] = [
     evolution: "kadabra",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1139,7 +1427,11 @@ export const windmon: Windmon[] = [
     evolution: "alakazam",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1154,7 +1446,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1170,7 +1466,11 @@ export const windmon: Windmon[] = [
     evolution: "machoke",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1186,7 +1486,11 @@ export const windmon: Windmon[] = [
     evolution: "machamp",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1201,7 +1505,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1217,7 +1525,11 @@ export const windmon: Windmon[] = [
     evolution: "weepinbell",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1233,7 +1545,11 @@ export const windmon: Windmon[] = [
     evolution: "victreebel",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1249,7 +1565,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-victreebel",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1264,7 +1584,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1280,7 +1604,11 @@ export const windmon: Windmon[] = [
     evolution: "tentacruel",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1295,7 +1623,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1311,7 +1643,11 @@ export const windmon: Windmon[] = [
     evolution: "graveler",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1327,7 +1663,11 @@ export const windmon: Windmon[] = [
     evolution: "golem",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1342,7 +1682,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1358,7 +1702,11 @@ export const windmon: Windmon[] = [
     evolution: "rapidash",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1373,7 +1721,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1389,7 +1741,11 @@ export const windmon: Windmon[] = [
     evolution: "slowbro",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1404,7 +1760,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1420,7 +1780,11 @@ export const windmon: Windmon[] = [
     evolution: "magneton",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1435,7 +1799,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1450,7 +1818,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1466,7 +1838,11 @@ export const windmon: Windmon[] = [
     evolution: "dodrio",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1481,7 +1857,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1497,7 +1877,11 @@ export const windmon: Windmon[] = [
     evolution: "dewgong",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1512,7 +1896,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1528,7 +1916,11 @@ export const windmon: Windmon[] = [
     evolution: "muk",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1543,7 +1935,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1559,7 +1955,11 @@ export const windmon: Windmon[] = [
     evolution: "cloyster",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1574,7 +1974,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1590,7 +1994,11 @@ export const windmon: Windmon[] = [
     evolution: "haunter",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1606,7 +2014,11 @@ export const windmon: Windmon[] = [
     evolution: "gengar",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1622,7 +2034,11 @@ export const windmon: Windmon[] = [
     mega: "mega-gengar",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1637,7 +2053,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1652,7 +2072,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1668,7 +2092,11 @@ export const windmon: Windmon[] = [
     evolution: "hypno",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1683,7 +2111,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1699,7 +2131,11 @@ export const windmon: Windmon[] = [
     evolution: "kingler",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1714,7 +2150,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1730,7 +2170,11 @@ export const windmon: Windmon[] = [
     evolution: "electrode",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1745,7 +2189,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1761,7 +2209,11 @@ export const windmon: Windmon[] = [
     evolution: "exeggutor",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1776,7 +2228,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1792,7 +2248,11 @@ export const windmon: Windmon[] = [
     evolution: "marowak",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1807,7 +2267,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1822,7 +2286,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1837,7 +2305,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1852,7 +2324,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1868,7 +2344,11 @@ export const windmon: Windmon[] = [
     evolution: "weezing",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1883,7 +2363,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1899,7 +2383,11 @@ export const windmon: Windmon[] = [
     evolution: "rhydon",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1914,7 +2402,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1929,7 +2421,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1944,7 +2440,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1960,7 +2460,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-kangaskhan",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1975,7 +2479,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -1991,7 +2499,11 @@ export const windmon: Windmon[] = [
     evolution: "seedra",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2006,7 +2518,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2022,7 +2538,11 @@ export const windmon: Windmon[] = [
     evolution: "seaking",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2037,7 +2557,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2053,7 +2577,11 @@ export const windmon: Windmon[] = [
     evolution: "starmie",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2069,7 +2597,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-starmie",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2084,7 +2616,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2099,7 +2635,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2114,7 +2654,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2129,7 +2673,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2144,7 +2692,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2159,7 +2711,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2174,7 +2730,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2189,7 +2749,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2205,7 +2769,11 @@ export const windmon: Windmon[] = [
     evolution: "gyarados",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2220,7 +2788,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2235,7 +2807,11 @@ export const windmon: Windmon[] = [
     speed: 1,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2250,7 +2826,11 @@ export const windmon: Windmon[] = [
     speed: 48,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2266,7 +2846,11 @@ export const windmon: Windmon[] = [
     evolution: ["vaporeon", "jolteon", "flareon"],
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2281,7 +2865,11 @@ export const windmon: Windmon[] = [
     speed: 65,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2296,7 +2884,11 @@ export const windmon: Windmon[] = [
     speed: 130,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2311,7 +2903,11 @@ export const windmon: Windmon[] = [
     speed: 65,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2326,7 +2922,11 @@ export const windmon: Windmon[] = [
     speed: 40,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2342,7 +2942,11 @@ export const windmon: Windmon[] = [
     evolution: "omastar",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2357,7 +2961,11 @@ export const windmon: Windmon[] = [
     speed: 55,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2373,7 +2981,11 @@ export const windmon: Windmon[] = [
     evolution: "kabutops",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2388,7 +3000,11 @@ export const windmon: Windmon[] = [
     speed: 80,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2404,7 +3020,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: "mega-aerodactyl",
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2419,7 +3039,11 @@ export const windmon: Windmon[] = [
     speed: 150,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2434,7 +3058,11 @@ export const windmon: Windmon[] = [
     speed: 30,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2449,7 +3077,11 @@ export const windmon: Windmon[] = [
     speed: 85,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2464,7 +3096,11 @@ export const windmon: Windmon[] = [
     speed: 100,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2479,7 +3115,11 @@ export const windmon: Windmon[] = [
     speed: 90,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2495,7 +3135,11 @@ export const windmon: Windmon[] = [
     evolution: "dragonair",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2511,7 +3155,11 @@ export const windmon: Windmon[] = [
     evolution: "dragonite",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2527,7 +3175,11 @@ export const windmon: Windmon[] = [
     mega: "mega-dragonite",
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2542,7 +3194,11 @@ export const windmon: Windmon[] = [
     speed: 120,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2558,7 +3214,11 @@ export const windmon: Windmon[] = [
     abilities: [],
     mega: ["mega-mewtwo-x", "mega-mewtwo-y"],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2573,7 +3233,11 @@ export const windmon: Windmon[] = [
     speed: 130,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2588,7 +3252,11 @@ export const windmon: Windmon[] = [
     speed: 140,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
   {
@@ -2603,7 +3271,11 @@ export const windmon: Windmon[] = [
     speed: 100,
     abilities: [],
     description: "",
-    sprite: "",
+    sprite: {
+      front: "/public/sprites/front/{}.gif",
+      back: "/public/sprites/back/{}.gif",
+    },
+    icon: "/public/windmon_icons/{}.png",
     moves: [],
   },
 ];

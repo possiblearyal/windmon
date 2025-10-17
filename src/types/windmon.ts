@@ -12,7 +12,11 @@ export interface Windmon {
   mega?: string | string[];
   abilities?: string[];
   description?: string;
-  sprite: string;
+  sprite: {
+    front: string;
+    back: string;
+  };
+  icon: string;
   moves?: string[];
 }
 
