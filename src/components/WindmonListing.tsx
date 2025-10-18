@@ -1,7 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Skeleton } from "./ui/skeleton";
+import { Windmon } from "@/types/windmon";
 
-function WindmonListing({ index }: { index: number }) {
+interface WindmonListingProps {
+  windmon: Windmon;
+  index: number;
+}
+
+function WindmonListing({ windmon, index }: WindmonListingProps) {
   const [isVisible, setisVisible] = useState<boolean>(false);
 
   useEffect(() => {
