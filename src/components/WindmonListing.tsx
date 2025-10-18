@@ -15,10 +15,27 @@ interface WindmonListingProps {
 
 function WindmonListing({ windmon, index }: WindmonListingProps) {
   const [isVisible, setisVisible] = useState<boolean>(false);
+  const [src, setSrc] = useState<string>("");
 
   useEffect(() => {
     const timer = setTimeout(() => {
       setisVisible(true);
+      setSrc(() =>
+        windmon.icon
+          .replace("/public", "")
+          .replace(
+            "{}",
+            windmon.name
+              .replace("-♀", "-f")
+              .replace("-♂", "-m")
+              .replace(" ", "-")
+              .replace(".", "-")
+              .replace("'", "")
+              .replace("mega-", "") // Temporary fix
+              .replace("-x", "")
+              .replace("-y", "")
+          )
+      );
     }, index * 25);
 
     return () => clearTimeout(timer);
@@ -43,29 +60,9 @@ function WindmonListing({ windmon, index }: WindmonListingProps) {
                 height={192}
                 width={192}
                 placeholder="blur"
-                blurDataURL={windmon.icon
-                  .replace("/public", "")
-                  .replace(
-                    "{}",
-                    windmon.name
-                      .replace("♀", "-f")
-                      .replace("♂", "-m")
-                      .replace(" ", "-")
-                      .replace(".", "")
-                      .replace("'", "")
-                  )}
+                blurDataURL={src}
                 quality={100}
-                src={windmon.icon
-                  .replace("/public", "")
-                  .replace(
-                    "{}",
-                    windmon.name
-                      .replace("-♀", "-f")
-                      .replace("-♂", "-m")
-                      .replace(" ", "-")
-                      .replace(".", "-")
-                      .replace("'", "")
-                  )}
+                src={src}
                 alt={windmon.name}
               ></Image>
             </div>
