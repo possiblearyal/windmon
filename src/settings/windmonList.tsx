@@ -18,7 +18,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -38,7 +38,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -58,7 +58,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -77,7 +77,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -97,7 +97,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -117,7 +117,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -137,7 +137,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -156,7 +156,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -175,7 +175,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -195,7 +195,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -215,7 +215,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -235,7 +235,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -254,7 +254,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -274,7 +274,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -294,7 +294,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -313,7 +313,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -333,7 +333,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -353,7 +353,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -373,7 +373,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -393,7 +393,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -413,7 +413,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -433,7 +433,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -453,7 +453,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -472,7 +472,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -492,7 +492,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -511,7 +511,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -531,7 +531,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -550,7 +550,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -570,7 +570,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -589,7 +589,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -609,7 +609,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -629,7 +629,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -648,7 +648,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -667,7 +667,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -687,7 +687,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -706,7 +706,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -726,7 +726,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -746,7 +746,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -765,7 +765,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -785,7 +785,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -805,7 +805,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -824,7 +824,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -844,7 +844,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -864,7 +864,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -883,7 +883,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -903,7 +903,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -922,7 +922,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -942,7 +942,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -961,7 +961,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -981,7 +981,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1000,7 +1000,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1020,7 +1020,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1040,7 +1040,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1059,7 +1059,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1079,7 +1079,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1098,7 +1098,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1118,7 +1118,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1137,7 +1137,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1157,7 +1157,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1176,7 +1176,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1196,7 +1196,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1215,7 +1215,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1235,7 +1235,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1254,7 +1254,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1274,7 +1274,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1293,7 +1293,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1313,7 +1313,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1332,7 +1332,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1352,7 +1352,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1372,7 +1372,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1391,7 +1391,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1411,7 +1411,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1431,7 +1431,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1450,7 +1450,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1470,7 +1470,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1490,7 +1490,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1509,7 +1509,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1529,7 +1529,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1549,7 +1549,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1569,7 +1569,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1588,7 +1588,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1608,7 +1608,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1627,7 +1627,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1647,7 +1647,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1667,7 +1667,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1686,7 +1686,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1706,7 +1706,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1725,7 +1725,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1745,7 +1745,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1764,7 +1764,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1784,7 +1784,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1803,7 +1803,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1822,7 +1822,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1842,7 +1842,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1861,7 +1861,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1881,7 +1881,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1900,7 +1900,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1920,7 +1920,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1939,7 +1939,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1959,7 +1959,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1978,7 +1978,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -1998,7 +1998,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2018,7 +2018,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2038,7 +2038,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2057,7 +2057,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2076,7 +2076,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2096,7 +2096,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2115,7 +2115,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2135,7 +2135,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2154,7 +2154,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2174,7 +2174,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2193,7 +2193,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2213,7 +2213,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2232,7 +2232,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2252,7 +2252,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2271,7 +2271,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2290,7 +2290,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2309,7 +2309,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2328,7 +2328,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2348,7 +2348,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2367,7 +2367,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2387,7 +2387,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2406,7 +2406,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2425,7 +2425,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2444,7 +2444,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2464,7 +2464,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2483,7 +2483,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2503,7 +2503,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2522,7 +2522,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2542,7 +2542,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2561,7 +2561,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2581,7 +2581,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2601,7 +2601,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2620,7 +2620,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2639,7 +2639,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2658,7 +2658,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2677,7 +2677,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2696,7 +2696,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2715,7 +2715,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2734,7 +2734,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2753,7 +2753,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2773,7 +2773,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2792,7 +2792,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2811,7 +2811,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2830,7 +2830,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2850,7 +2850,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2869,7 +2869,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2888,7 +2888,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2907,7 +2907,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2926,7 +2926,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2946,7 +2946,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2965,7 +2965,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -2985,7 +2985,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3004,7 +3004,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3024,7 +3024,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3043,7 +3043,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3062,7 +3062,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3081,7 +3081,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3100,7 +3100,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3119,7 +3119,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3139,7 +3139,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3159,7 +3159,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3179,7 +3179,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3198,7 +3198,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3218,7 +3218,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3237,7 +3237,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3256,7 +3256,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
   {
@@ -3275,7 +3275,7 @@ export const windmon: Windmon[] = [
       front: "/public/sprites/front/{}.png",
       back: "/public/sprites/back/{}.png",
     },
-    icon: "/public/windmon_icons/{}.png",
+    icon: "/public/sprites/icons/{}.png",
     moves: [],
   },
 ];

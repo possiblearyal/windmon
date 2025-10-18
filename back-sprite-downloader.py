@@ -1,7 +1,7 @@
 import os
 import requests
 
-pokemonNames = [
+windmonNames = [
     "Bulbasaur","Ivysaur","Venusaur","Charmander","Charmeleon","Charizard",
     "Squirtle","Wartortle","Blastoise","Caterpie","Metapod","Butterfree",
     "Weedle","Kakuna","Beedrill","Pidgey","Pidgeotto","Pidgeot","Rattata",
@@ -28,7 +28,7 @@ pokemonNames = [
     "Moltres","Dratini","Dragonair","Dragonite","Mewtwo","Mew"
 ]
 
-save_dir = "pokemon_back_pngs"
+save_dir = "windmon_back_pngs"
 os.makedirs(save_dir, exist_ok=True)
 
 base_url = "https://pokemon-project.com/pokedex/img/sprite/BW/Animado/png/Espalda/"
@@ -42,9 +42,9 @@ def normalize(name):
             .replace("'", "")
           )
 
-for i, pokemon in enumerate(pokemonNames, start=1):
+for i, windmon in enumerate(windmonNames, start=1):
     number = f"{i:03}" 
-    file_name = normalize(pokemon)
+    file_name = normalize(windmon)
     url = f"{base_url}{number}.png"
 
     response = requests.get(url)
@@ -52,6 +52,6 @@ for i, pokemon in enumerate(pokemonNames, start=1):
         path = os.path.join(save_dir, f"{file_name}.png")
         with open(path, "wb") as f:
             f.write(response.content)
-        print(f"Downloaded #{number}: {pokemon}")
+        print(f"Downloaded #{number}: {windmon}")
     else:
         print(f"Failed: #{number} ({url})")
