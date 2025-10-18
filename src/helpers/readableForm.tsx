@@ -2,8 +2,6 @@ export const readableUrl = (icon: string, name: string) => {
   return icon.replace("/public", "").replace(
     "{}",
     name
-      .replace("-♀", "-f")
-      .replace("-♂", "-m")
       .replace(" ", "-")
       .replace(".", "-")
       .replace("'", "")
@@ -17,4 +15,8 @@ export const readableName = (name: string) => {
   return (name.charAt(0).toUpperCase() + name.slice(1))
     .replaceAll(".", ". ")
     .replaceAll("-", " ");
+};
+
+export const readablePathname = (pathname: string) => {
+  return pathname.replace("/windmon/", "").replaceAll("/", "");
 };

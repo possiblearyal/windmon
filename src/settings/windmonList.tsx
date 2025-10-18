@@ -710,7 +710,7 @@ export const windmonList: Windmon[] = [
   },
   {
     winddexNumber: 29,
-    name: "nidoran-♀",
+    name: "nidoran-female",
     type: ["poison"],
     hp: 1,
     attack: 1,
@@ -769,7 +769,7 @@ export const windmonList: Windmon[] = [
   },
   {
     winddexNumber: 32,
-    name: "nidoran-♂",
+    name: "nidoran-male",
     type: ["poison"],
     hp: 1,
     attack: 1,
