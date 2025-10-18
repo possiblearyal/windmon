@@ -6,6 +6,7 @@ import { Windmon } from "@/types/windmon";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { typeChart } from "../settings/types";
+import Image from "next/image";
 
 interface WindmonListingProps {
   windmon: Windmon;
@@ -34,7 +35,41 @@ function WindmonListing({ windmon, index }: WindmonListingProps) {
         })}
       >
         <div className="flex flex-col w-full">
-          {/* Image */}
+          <div className="group relative bg-zinc-100 aspect-square overflow-hidden">
+            <div className="relative h-full w-full bg-white flex items-center justify-center">
+              <Image
+                priority
+                className="mx-auto h-full w-auto object-contain"
+                height={192}
+                width={192}
+                placeholder="blur"
+                blurDataURL={windmon.icon
+                  .replace("/public", "")
+                  .replace(
+                    "{}",
+                    windmon.name
+                      .replace("♀", "-f")
+                      .replace("♂", "-m")
+                      .replace(" ", "-")
+                      .replace(".", "")
+                      .replace("'", "")
+                  )}
+                quality={100}
+                src={windmon.icon
+                  .replace("/public", "")
+                  .replace(
+                    "{}",
+                    windmon.name
+                      .replace("-♀", "-f")
+                      .replace("-♂", "-m")
+                      .replace(" ", "-")
+                      .replace(".", "-")
+                      .replace("'", "")
+                  )}
+                alt={windmon.name}
+              ></Image>
+            </div>
+          </div>
 
           <div className="flex flex-col w-full items-center justify-center px-2 pb-4 rounded-b-xl">
             <p className="mt-4 text-sm text-gray-500 line-clamp-1">

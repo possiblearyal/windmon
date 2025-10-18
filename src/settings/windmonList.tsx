@@ -2495,7 +2495,7 @@ export const windmonList: Windmon[] = [
     specialAttack: 1,
     specialDefense: 1,
     speed: 1,
-    evolution: "seedra",
+    evolution: "seadra",
     abilities: [],
     description: "",
     sprite: {
@@ -2507,7 +2507,7 @@ export const windmonList: Windmon[] = [
   },
   {
     winddexNumber: 117,
-    name: "seedra",
+    name: "seadra",
     type: ["water"],
     hp: 1,
     attack: 1,
