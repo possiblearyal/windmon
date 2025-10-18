@@ -7,6 +7,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { typeChart } from "../settings/types";
 import Image from "next/image";
+import { readableName, readableUrl } from "@/helpers/readableForm";
 
 interface WindmonListingProps {
   windmon: Windmon;
@@ -15,31 +16,10 @@ interface WindmonListingProps {
 
 function WindmonListing({ windmon, index }: WindmonListingProps) {
   const [isVisible, setisVisible] = useState<boolean>(false);
-  const [src, setSrc] = useState<string>("");
-  const [qualityName, setQualityName] = useState<string>("");
 
   useEffect(() => {
     const timer = setTimeout(() => {
       setisVisible(true);
-      setSrc(() =>
-        windmon.icon.replace("/public", "").replace(
-          "{}",
-          windmon.name
-            .replace("-♀", "-f")
-            .replace("-♂", "-m")
-            .replace(" ", "-")
-            .replace(".", "-")
-            .replace("'", "")
-            .replace("mega-", "") // Temporary fix
-            .replace("-x", "")
-            .replace("-y", "")
-        )
-      );
-      setQualityName(() =>
-        (windmon.name.charAt(0).toUpperCase() + windmon.name.slice(1))
-          .replaceAll(".", ". ")
-          .replaceAll("-", " ")
-      );
     }, index * 25);
 
     return () => clearTimeout(timer);
@@ -64,9 +44,9 @@ function WindmonListing({ windmon, index }: WindmonListingProps) {
                 height={192}
                 width={192}
                 placeholder="blur"
-                blurDataURL={src}
+                blurDataURL={readableUrl(windmon.icon, windmon.name)}
                 quality={100}
-                src={src}
+                src={readableUrl(windmon.icon, windmon.name)}
                 alt={windmon.name}
               ></Image>
             </div>
@@ -77,7 +57,7 @@ function WindmonListing({ windmon, index }: WindmonListingProps) {
               #{windmon.winddexNumber.toString().padStart(3, "0")}
             </p>
             <h3 className="mt-1 font-medium text-lg text-gray-700 line-clamp-2 flex flex-row items-center justify-between">
-              {qualityName}
+              {readableName(windmon.name)}
             </h3>
             <div className="mt-1 flex flex-row items-center justify-center gap-2">
               {windmon.type.map((type, index) => (
