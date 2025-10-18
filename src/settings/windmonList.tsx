@@ -387,7 +387,6 @@ export const windmon: Windmon[] = [
     specialDefense: 1,
     speed: 1,
     abilities: [],
-    mega: "mega-beedrill",
     description: "",
     sprite: {
       front: "/public/sprites/front/{}.png",
