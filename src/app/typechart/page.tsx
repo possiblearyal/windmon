@@ -16,7 +16,7 @@ export default function TypeChartTable() {
   };
 
   return (
-    <div className="overflow-auto h-[99vh] flex flex-row items-center justify-center">
+    <div className="overflow-auto h-screen flex flex-row items-center justify-center">
       <table className="border-collapse border border-border w-full h-full">
         <thead>
           <tr className="bg-black text-white">

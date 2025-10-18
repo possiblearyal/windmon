@@ -1,6 +1,6 @@
 import { Windmon } from "@/types/windmon";
 
-export const windmon: Windmon[] = [
+export const windmonList: Windmon[] = [
   {
     winddexNumber: 1,
     name: "bulbasaur",
