@@ -927,7 +927,7 @@ export const windmonList: Windmon[] = [
   {
     winddexNumber: 39,
     name: "jigglypuff",
-    type: ["normal", "fairy"],
+    type: ["sound"],
     hp: 1,
     attack: 1,
     defense: 1,
@@ -947,7 +947,7 @@ export const windmonList: Windmon[] = [
   {
     winddexNumber: 40,
     name: "wigglytuff",
-    type: ["normal", "fairy"],
+    type: ["sound", "fairy"],
     hp: 1,
     attack: 1,
     defense: 1,

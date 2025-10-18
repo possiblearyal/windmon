@@ -16,25 +16,29 @@ interface WindmonListingProps {
 function WindmonListing({ windmon, index }: WindmonListingProps) {
   const [isVisible, setisVisible] = useState<boolean>(false);
   const [src, setSrc] = useState<string>("");
+  const [qualityName, setQualityName] = useState<string>("");
 
   useEffect(() => {
     const timer = setTimeout(() => {
       setisVisible(true);
       setSrc(() =>
-        windmon.icon
-          .replace("/public", "")
-          .replace(
-            "{}",
-            windmon.name
-              .replace("-♀", "-f")
-              .replace("-♂", "-m")
-              .replace(" ", "-")
-              .replace(".", "-")
-              .replace("'", "")
-              .replace("mega-", "") // Temporary fix
-              .replace("-x", "")
-              .replace("-y", "")
-          )
+        windmon.icon.replace("/public", "").replace(
+          "{}",
+          windmon.name
+            .replace("-♀", "-f")
+            .replace("-♂", "-m")
+            .replace(" ", "-")
+            .replace(".", "-")
+            .replace("'", "")
+            .replace("mega-", "") // Temporary fix
+            .replace("-x", "")
+            .replace("-y", "")
+        )
+      );
+      setQualityName(() =>
+        (windmon.name.charAt(0).toUpperCase() + windmon.name.slice(1))
+          .replaceAll(".", ". ")
+          .replaceAll("-", " ")
       );
     }, index * 25);
 
@@ -73,7 +77,7 @@ function WindmonListing({ windmon, index }: WindmonListingProps) {
               #{windmon.winddexNumber.toString().padStart(3, "0")}
             </p>
             <h3 className="mt-1 font-medium text-lg text-gray-700 line-clamp-2 flex flex-row items-center justify-between">
-              {windmon.name.charAt(0).toUpperCase() + windmon.name.slice(1)}
+              {qualityName}
             </h3>
             <div className="mt-1 flex flex-row items-center justify-center gap-2">
               {windmon.type.map((type, index) => (
