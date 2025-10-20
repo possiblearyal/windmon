@@ -81,6 +81,10 @@ function WindmonData() {
               </div>
               <div className="w-full h-full flex flex-col items-center justify-center gap-4">
                 <h2 className="text-3xl">Winddex Data</h2>
+                <div className="flex flex-col items-center justify-center gap-2">
+                  <span>Winddex Number: {windmon.winddexNumber}</span>
+                  <span>Windmon: {windmon.name}</span>
+                </div>
               </div>
             </div>
           </div>
